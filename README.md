@@ -8,8 +8,6 @@
 
 GeneChat is a local-first MCP server that annotates your whole-genome VCF once, then serves it as tools so you can ask questions about pharmacogenomics, disease risk, carrier status, and more — with your raw file never leaving your machine.
 
-**[Try the live demo →](https://genechat-demo.fly.dev/)**
-
 ![GeneChat example conversation](https://raw.githubusercontent.com/natecostello/genechat-mcp/main/docs/images/genechat-giab-example.gif)
 
 **Things you can ask:**
@@ -215,27 +213,6 @@ Add GeneChat as a stdio MCP server in your client's settings. The command is `ge
     }
   }
 }
-```
-
-**Try the remote demo (no installation needed):**
-
-For clients that support remote MCP servers, connect to `https://genechat-demo.fly.dev/sse`. In Claude Desktop, go to Settings > Connectors (requires Pro/Max/Team/Enterprise), or use the [mcp-remote](https://www.npmjs.com/package/mcp-remote) bridge:
-
-```json
-{
-  "mcpServers": {
-    "genechat-demo": {
-      "command": "npx",
-      "args": ["-y", "mcp-remote", "https://genechat-demo.fly.dev/sse"]
-    }
-  }
-}
-```
-
-Claude Code:
-
-```bash
-claude mcp add genechat-demo --transport sse https://genechat-demo.fly.dev/sse
 ```
 
 ### Multiple genomes
